@@ -1,0 +1,88 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+#main-header {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: #0066cc;
+    text-align: center;
+    text-decoration: underline;
+}
+
+h3 {
+    color: #1466a3;
+}
+
+/* Main content */
+main {
+    width: 80%;
+    margin: auto;
+}
+
+/* Event cards */
+.event-card {
+    background-color: white;
+    border: 2px solid #0066cc;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+/* Contact list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    width: fit-content;
+}
+
+li {
+    border-left: 4px solid #0066cc;
+    padding: 10px 15px;
+    margin: 8px 0;
+    background-color: white;
+    min-width: 220px;
+}
+
+/* Buttons */
+button {
+    background-color: #0066cc;
+    color: white;
+    padding: 0.8em 1.5em;
+    border: none;
+    border-radius: 8px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #003366;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
